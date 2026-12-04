@@ -287,6 +287,13 @@ if ! grep -q "megadrive-jp.ungroup" /userdata/system/configs/emulationstation/es
     sed -i '$i'"$(echo "\\\t<bool name=\"megadrive-jp.ungroup\" value=\"true\" />")" /userdata/system/configs/emulationstation/es_settings.cfg
 fi
 
+# Split systems grouped in arcade3d
+for ARCADE3DSYSTEM in konami573 konamicobra konamigq konamigticlub konamigv konamigx konamihornet konamim2 konaminwktr konamipolygonet konamivipe>
+    if ! grep -q "name=\"${ARCADE3DSYSTEM}.ungroup\"" /userdata/system/configs/emulationstation/es_settings.cfg; then
+        sed -i '$i'"$(echo "\\\t<bool name=\"${ARCADE3DSYSTEM}.ungroup\" value=\"true\" />")" /userdata/system/configs/emulationstation/es_settin>
+    fi
+done
+
 if [[ "$CURRENTRGSVERSION" =~ ^42 ]]; then
     echo 'RGS Upgrade from v42 to v43 finished. The system will reboot.'
     sleep 5
