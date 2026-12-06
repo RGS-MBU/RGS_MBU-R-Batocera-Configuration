@@ -128,6 +128,8 @@ else
  rm -rf /userdata/system/wine/custom/system/wine/custom/GE-Proton11-12-x86_64/
  rm -rf /userdata/system/wine/custom/system/wine/custom/GE-Proton11-13-x86_64/
  rm -rf /userdata/system/wine/custom/system/wine/custom/GE-Proton11-14-x86_64/
+ rm -rf /userdata/system/wine/custom/system/wine/custom/GE-Proton11-15-x86_64/
+ rm -rf /userdata/system/wine/custom/system/wine/custom/GE-Proton11-16-x86_64/
  rm /usedata/system/rgs/emulators/windows-arcade-loader/wine-prefix/apm3-test.tar.gz b/system/rgs/emulators/windows-arcade-loader/wine-prefix/apm3-test.tar.gz
  rm /usedata/system/rgs/emulators/windows-arcade-loader/wine-prefix/apm3-test.tar.gz b/system/rgs/emulators/windows-arcade-loader/wine-prefix/apm3-test.version
  rm /userdata/system/rgs/emulators/windows-arcade-loader/wine-prefix/hog-wild.tar.gz b/system/rgs/emulators/windows-arcade-loader/wine-prefix/hog-wild.tar.gz
@@ -288,9 +290,9 @@ if ! grep -q "megadrive-jp.ungroup" /userdata/system/configs/emulationstation/es
 fi
 
 # Split systems grouped in arcade3d
-for ARCADE3DSYSTEM in konami573 konamicobra konamigq konamigticlub konamigv konamigx konamihornet konamim2 konaminwktr konamipolygonet konamivipe>
+for ARCADE3DSYSTEM in konami573 konamicobra konamigq konamigticlub konamigv konamigx konamihornet konamim2 konaminwktr konamipolygonet konamiviper midwayvunit namco11 namco12 namco22 namco23 neogeo64 taitofx1 taitognet tecmotps zn1 zn2; do
     if ! grep -q "name=\"${ARCADE3DSYSTEM}.ungroup\"" /userdata/system/configs/emulationstation/es_settings.cfg; then
-        sed -i '$i'"$(echo "\\\t<bool name=\"${ARCADE3DSYSTEM}.ungroup\" value=\"true\" />")" /userdata/system/configs/emulationstation/es_settin>
+        sed -i '$i'"$(echo "\\\t<bool name=\"${ARCADE3DSYSTEM}.ungroup\" value=\"true\" />")" /userdata/system/configs/emulationstation/es_settings.cfg
     fi
 done
 
