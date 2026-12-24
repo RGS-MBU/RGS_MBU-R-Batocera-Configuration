@@ -130,6 +130,8 @@ else
  rm -rf /userdata/system/wine/custom/system/wine/custom/GE-Proton11-14-x86_64/
  rm -rf /userdata/system/wine/custom/system/wine/custom/GE-Proton11-15-x86_64/
  rm -rf /userdata/system/wine/custom/system/wine/custom/GE-Proton11-16-x86_64/
+ rm -rf /userdata/system/wine/custom/system/wine/custom/GE-Proton11-17-x86_64/
+ rm -rf /userdata/system/wine/custom/system/wine/custom/GE-Proton11-18-x86_64/
  rm /usedata/system/rgs/emulators/windows-arcade-loader/wine-prefix/apm3-test.tar.gz b/system/rgs/emulators/windows-arcade-loader/wine-prefix/apm3-test.tar.gz
  rm /usedata/system/rgs/emulators/windows-arcade-loader/wine-prefix/apm3-test.tar.gz b/system/rgs/emulators/windows-arcade-loader/wine-prefix/apm3-test.version
  rm /userdata/system/rgs/emulators/windows-arcade-loader/wine-prefix/hog-wild.tar.gz b/system/rgs/emulators/windows-arcade-loader/wine-prefix/hog-wild.tar.gz
